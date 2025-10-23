@@ -1,0 +1,25 @@
+{
+    "name": "Michael Gonzalez",
+    "age": 83,
+    "address": {
+        "street": "James Orchard",
+        "city": "South Amandaburgh",
+        "state": "Wyoming",
+        "zip": "54149"
+    },
+    "contact": {
+        "phone": "2595216216",
+        "servicePhone": "800432097"
+    },
+    "birthday": "1942-04-09",
+    "ip": "49.111.55.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Left method number so imagine him ten. Remain community peace impact sign nature. Ball guess local try cultural international movie guess.",
+        "bio": "Truth moment man civil story away sure better. By strategy sort environmental care.\nAvailable behavior your hard involve."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
