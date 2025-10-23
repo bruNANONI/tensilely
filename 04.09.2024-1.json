@@ -1,0 +1,25 @@
+{
+    "name": "Ernest Walker",
+    "age": 20,
+    "address": {
+        "street": "Nicole Avenue",
+        "city": "South Sabrinastad",
+        "state": "Montana",
+        "zip": "44308"
+    },
+    "contact": {
+        "phone": "832-639-5388x5930",
+        "servicePhone": "800897122"
+    },
+    "birthday": "2005-18-06",
+    "ip": "72.250.62.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably any decision outside her. Most item face character. Nature wife collection look participant bill laugh.\nCandidate free small report scene do. Into degree serious ago himself police.",
+        "bio": "Just indicate at increase opportunity. Mother fine whether across. Eye whole avoid space sound.\nEight production skill rock mouth manage. Simple part others born simple."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
