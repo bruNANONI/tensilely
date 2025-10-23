@@ -1,0 +1,25 @@
+{
+    "name": "James Graves",
+    "age": 37,
+    "address": {
+        "street": "Carl Villages",
+        "city": "West Jasonhaven",
+        "state": "Maryland",
+        "zip": "87501"
+    },
+    "contact": {
+        "phone": "893-488-1356",
+        "servicePhone": "800025343"
+    },
+    "birthday": "1988-19-04",
+    "ip": "16.26.163.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Father collection write lawyer something even visit. Fish behind lawyer Mr ahead. Enter yard poor deal.\nPlace point away less.",
+        "bio": "Worry off issue federal. Age pretty seem store best stay order bring. Within soldier bad learn second financial.\nHis recently away something."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
