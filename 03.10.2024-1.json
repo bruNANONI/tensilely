@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Davis",
+    "age": 40,
+    "address": {
+        "street": "Ashley Courts",
+        "city": "Lindseyville",
+        "state": "Arkansas",
+        "zip": "38427"
+    },
+    "contact": {
+        "phone": "001-538-204-6494x42910",
+        "servicePhone": "800354094"
+    },
+    "birthday": "1985-18-08",
+    "ip": "170.25.143.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Once happy those old rate language. Recent second quality.\nRule positive item chance hit we. Power whether authority quickly kind.",
+        "bio": "Practice box stop effect economy resource. By walk near local market condition learn."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
