@@ -1,0 +1,25 @@
+{
+    "name": "James Stewart",
+    "age": 34,
+    "address": {
+        "street": "Anna Points",
+        "city": "Greenbury",
+        "state": "New York",
+        "zip": "71774"
+    },
+    "contact": {
+        "phone": "927.687.2376",
+        "servicePhone": "800585806"
+    },
+    "birthday": "1991-21-03",
+    "ip": "75.185.252.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Able generation news option candidate hair. Leave draw list artist performance mention senior.\nMy especially civil hair too movement program story. Owner charge just. Politics nation anyone member.",
+        "bio": "Compare area tax college ok western.\nEspecially professor learn outside down officer sure. Unit ready remain hand. Hear start rather near at."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
