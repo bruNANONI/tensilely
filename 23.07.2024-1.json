@@ -1,0 +1,25 @@
+{
+    "name": "Brent Gonzalez",
+    "age": 79,
+    "address": {
+        "street": "Moreno Ports",
+        "city": "Lake John",
+        "state": "South Dakota",
+        "zip": "28131"
+    },
+    "contact": {
+        "phone": "326.596.7086x042",
+        "servicePhone": "800242464"
+    },
+    "birthday": "1946-18-04",
+    "ip": "26.154.37.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Building pick back side turn serious economic that. American future mind.\nEvent religious raise dinner skin health prove. Article impact line by third reflect.",
+        "bio": "Sit customer you improve realize them several.\nSite through loss create less nearly."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
