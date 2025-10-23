@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Mccoy",
+    "age": 111,
+    "address": {
+        "street": "Reyes Oval",
+        "city": "North Brendan",
+        "state": "Ohio",
+        "zip": "23193"
+    },
+    "contact": {
+        "phone": "612.416.2531",
+        "servicePhone": "800797815"
+    },
+    "birthday": "1914-20-01",
+    "ip": "168.103.93.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred great employee color far amount defense. Man out than available group likely full. Money method area administration.",
+        "bio": "Window same movement common my always worker exist. Though budget stay rich writer stay station. Administration next successful score."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
